@@ -162,13 +162,8 @@ Dwa terminale **Dell Wyse 5010** i **HP T60 Thin Client** działają jako dodatk
 
 W przyszłości planuję objąć te urządzenia monitoringiem w **Zabbixie**. Na razie jest to plan, a nie działające wdrożenie.
 
-## 6. Administracja, diagnostyka i weryfikacja
 
-Sam montaż i konfiguracja urządzeń to dopiero początek. Chcę również rozumieć, jak infrastruktura zachowuje się podczas normalnej pracy i co dzieje się, gdy pojawia się problem.
-
-Z tego powodu ważne są dla mnie: zdalne zarządzanie przez SSH, sprawdzanie adresacji, analiza tras, testowanie połączeń między segmentami i weryfikacja działania DHCP. Raspberry Pi oraz dodatkowe hosty pozwalają mi wykonywać takie testy bez ingerowania w główny laptop.
-
-## 7. Co dalej?
+## 6. Co dalej?
 
 Homelab traktuję jako projekt, który będzie zmieniał się razem z moją wiedzą. Na najbliższy etap mam kilka pomysłów:
 
