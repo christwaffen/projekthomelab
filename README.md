@@ -25,9 +25,9 @@ Dostęp do Internetu zapewnia router **Huawei 4G LTE B535-232** z kartą SIM. To
 
 ## 2. Topologia i podłączone urządzenia
 
-Chciałem, żeby na diagramie dało się prześledzić drogę od połączenia z operatorem aż do konkretnego hosta. Dlatego przygotowuję odwzorowanie topologii w **Cisco Packet Tracerze**. Diagram przedstawia rzeczywiste połączenia, choć symbole urządzeń w programie mogą różnić się od moich modeli.
+Przygotowałem odwzorowanie topologii w **Cisco Packet Tracerze**. Diagram przedstawia rzeczywiste połączenia, choć symbole urządzeń w programie mogą różnić się od moich modeli.
 
-<!-- Tutaj wstawię diagram z Cisco Packet Tracera: ![Topologia homelabu](images/topologia.png) -->
+![Topologia homelabu](images/topologia.png)
 
 ### Urządzenia w homelabie
 
@@ -136,7 +136,7 @@ Mercusys pracuje jako **Access Point**. Skonfigurowałem na nim trzy aktywne sie
 | --- | --- | --- |
 | AP_Netlab2.4 | 2,4 GHz | 13 |
 | AP_Netlab5 | 5 GHz | 48 |
-| Guest_Netlab | 5 GHz | Nie podano osobno na zrzucie |
+| Guest_Netlab | 5 GHz |  |
 
 Na zrzucie widać również, że przewodowe połączenie AP działa z prędkością 1000 Mb/s w trybie Full Duplex. Hasła Wi-Fi ukryłem przed publikacją.
 
@@ -178,8 +178,5 @@ Homelab traktuję jako projekt, który będzie zmieniał się razem z moją wied
 4. **Monitoring w Zabbixie.** Chcę obserwować dostępność i parametry hostów Linux oraz urządzeń sieciowych.
 5. **VLSM.** Zamierzam sprawdzić, czy różne maski podsieci lepiej odpowiadają rzeczywistej liczbie urządzeń w segmentach.
 
-Tak wygląda panel, w którym będę konfigurował ACL. Na tym etapie lista reguł jest jeszcze pusta, a widoczny formularz jest przykładem otwartej konfiguracji, nie działającą regułą. Docelowe reguły będą zależały od tego, które segmenty mają mieć do siebie dostęp.
-
-![Formularz konfiguracji ACL na ER7206 przed wdrożeniem reguł](images/acl-formularz.png)
 
 W miarę kolejnych konfiguracji i eksperymentów będę uzupełniał dokumentację o wyniki, zdjęcia i własne obserwacje. Zależy mi nie tylko na tym, żeby infrastruktura działała, ale też żebym potrafił wyjaśnić **dlaczego działa właśnie w taki sposób**.
